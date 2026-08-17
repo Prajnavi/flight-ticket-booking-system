@@ -306,7 +306,7 @@ flight-ticket-booking-system/
 └── README.md
 ```
 
-### `flight_booking.py`
+### `flight_booking_app.py`
 
 Contains the complete Python source code for the flight ticket booking system.
 
