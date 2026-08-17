@@ -355,7 +355,7 @@ cd flight-ticket-booking-system
 ### Step 4: Run the Program
 
 ```bash
-python flight_booking.py
+python flight_booking_app.py
 ```
 
 ---
